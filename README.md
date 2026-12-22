@@ -80,6 +80,12 @@ On the dev set keyword-only search now beats hybrid; on the held-out set hybrid 
 default chosen before measuring, rather than pick a weighting that only the dev set supports.
 CI fails if hybrid dev recall drops below 0.65.
 
+I measured the table on 18 November 2026 with the earlier editions of two GPhC standards, one for
+professionals and one for registered pharmacies. The GPhC has since published November 2026
+editions of both, so I switched to those and ran both sets again on 22 December 2026. Held-out
+scores didn't change. On the dev set hybrid went from 0.69 to 0.73 and semantic from 0.65 to
+0.62, one question each way.
+
 ## Tests and CI
 
 `uv run pytest` runs the unit tests: chunking, rank fusion, the agent loop against a scripted
@@ -101,3 +107,7 @@ real pgvector service container and runs the retrieval eval, and builds the Dock
   The NHS pharmacy directory covers England and Wales only, and the tool says so.
 
 This is information, not legal advice.
+
+## Licence
+
+The code is MIT licensed (see `LICENSE`). The GPhC documents and the legislation it downloads are not part of this repository and keep their own terms.
