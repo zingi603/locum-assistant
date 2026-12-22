@@ -27,9 +27,9 @@ class Source:
 
 SOURCES: list[Source] = [
     Source("gphc-standards-professionals", "Standards for pharmacy professionals",
-           GPHC + "standards_for_pharmacy_professionals_may_2017_0.pdf", "pdf"),
+           GPHC + "2026-11/gphc-standards-for-pharmacy-professionals-updated-november-2026.pdf", "pdf"),
     Source("gphc-standards-pharmacies", "Standards for registered pharmacies",
-           GPHC + "document/standards_for_registered_pharmacies_june_2018_0.pdf", "pdf"),
+           GPHC + "2026-11/gphc-standards-for-registered-pharmacies-updated-November-2026.pdf", "pdf"),
     Source("gphc-safe-effective-team", "Guidance to ensure a safe and effective pharmacy team",
            GPHC + "2025-10/gphc-guidance-to-ensure-safe-effective-pharmacy-team-october-2025.pdf", "pdf"),
     Source("gphc-confidentiality", "In practice: guidance on confidentiality",
