@@ -101,3 +101,7 @@ real pgvector service container and runs the retrieval eval, and builds the Dock
   The NHS pharmacy directory covers England and Wales only, and the tool says so.
 
 This is information, not legal advice.
+
+## Licence
+
+The code is MIT licensed (see `LICENSE`). The GPhC documents and the legislation it downloads are not part of this repository and keep their own terms.
